@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="task_manager">
+        <div class="manager_look">
+            <header>Welcome back. Ready to tackle the day?</header>
+            <h2>My tasks</h2>
+            <p>What’s the main focus right now?</p>
+        </div>
+        <div class="input-manager">
+            <input type="text" placeholder="What needs to be done?">
+            <button class="btn">Add</button>
+        </div>
+        <div class="btns">
+            <button  class="active">All</button>
+            <button>Active</button>
+            <button>Completed</button>
+        </div>
+        <ul id="task-list"></ul>
+        <p class="empty-state">No tasks here yet. Add one above!</p>
+        <div class="footer">
+            <span>0 tasks left</span>
+            <button class="clear-btn">Clear completed</button>
+        </div>
+    </div>
+    <script src="style.js"></script>
+</body>
+</html>
